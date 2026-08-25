@@ -1,0 +1,19 @@
+Variabel,Deskripsi,Chi2_Stat,p_value,p_value_formatted,Derajat_Kebebasan,Cramers_V,Signifikansi
+has_prestasi,Rekam Jejak Prestasi (Punya vs Tidak),155.184,1.2761801725819803e-35,1.28e-35,1,0.1762,Sangat Signifikan (p < 0.001)
+Status_Generasi_Pertama,Generasi Pertama Kuliah (First-Gen),115.747,5.399084665520881e-27,5.40e-27,1,0.1521,Sangat Signifikan (p < 0.001)
+Kategori_UKT,Kelompok Tarif UKT (1-8),112.216,3.18445028909826e-21,3.18e-21,7,0.1498,Sangat Signifikan (p < 0.001)
+Pendidikan_Terakhir_Ayah,Pendidikan Terakhir Ayah,104.22,1.4473162466682965e-19,1.45e-19,7,0.1444,Sangat Signifikan (p < 0.001)
+Bekerja_Sambil_Kuliah,Bekerja Sambil Kuliah,100.841,9.965247784593303e-24,9.97e-24,1,0.142,Sangat Signifikan (p < 0.001)
+Kategori_Ekonomi,Kategori Sosial Ekonomi,98.155,4.851385122772553e-22,4.85e-22,2,0.1401,Sangat Signifikan (p < 0.001)
+Kendala_Utama,Kendala Utama yang Dihadapi,96.089,1.07700530249104e-20,1.08e-20,3,0.1386,Sangat Signifikan (p < 0.001)
+Tingkat_Dukungan_Keluarga,Skala Dukungan Keluarga (1-5),93.255,2.6774643299254093e-19,2.68e-19,4,0.1366,Sangat Signifikan (p < 0.001)
+Pendidikan_Terakhir_Ibu,Pendidikan Terakhir Ibu,79.369,1.852076691630282e-14,1.85e-14,7,0.126,Sangat Signifikan (p < 0.001)
+Kepemilikan_Rumah,Status Kepemilikan Rumah,52.499,3.981811364812113e-12,3.98e-12,2,0.1025,Sangat Signifikan (p < 0.001)
+Pekerjaan_Ayah,Pekerjaan Utama Ayah,37.891,3.1784332493695547e-06,3.18e-06,7,0.0871,Sangat Signifikan (p < 0.001)
+Tempat_Tinggal,Jenis Tempat Tinggal Saat Kuliah,23.22,3.6328626789396754e-05,3.63e-05,3,0.0681,Sangat Signifikan (p < 0.001)
+Ikut_Program_Pendampingan,Keikutsertaan Program Pendampingan,14.299,0.00015595623647722336,0.0002,1,0.0535,Sangat Signifikan (p < 0.001)
+Fakultas,Fakultas Tempat Studi,10.592,0.7177390524268199,0.7177,14,0.046,Tidak Signifikan
+Region_Pulau,Region Asal Geografis (Pulau),3.456,0.6299886050356662,0.6300,5,0.0263,Tidak Signifikan
+Status_Penerima_Beasiswa,Status Penerima Beasiswa,0.863,0.35297675771307147,0.3530,1,0.0131,Tidak Signifikan
+is_Jawa,Domisili (Jawa vs Luar Jawa),0.459,0.49811457690682603,0.4981,1,0.0096,Tidak Signifikan
+Jenis_Kelamin,Jenis Kelamin (Gender),0.0,0.9922635615511636,0.9923,1,0.0001,Tidak Signifikan

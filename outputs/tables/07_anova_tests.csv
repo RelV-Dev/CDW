@@ -1,0 +1,4 @@
+Variabel_Grup,Target,F_Statistic,ANOVA_p_value,Kruskal_Wallis_H,KW_p_value,Kesimpulan
+"Jumlah Faktor Risiko (0, 1, 2, 3)",IPK_Mahasiswa,312.1,9.97e-186,733.46,1.16e-158,Signifikan: IPK menurun tajam seiring akumulasi faktor risiko
+Kategori UKT (1 s.d. 8),IPK_Mahasiswa,52.89,3.30e-73,320.67,2.32e-65,Signifikan: Mahasiswa UKT 1-2 memiliki rata-rata IPK lebih rendah
+Dukungan Keluarga (1 s.d. 5),IPK_Mahasiswa,107.63,4.22e-88,368.63,1.66e-78,Signifikan: Dukungan keluarga berkorelasi linier positif dengan IPK

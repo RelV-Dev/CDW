@@ -1,0 +1,3 @@
+Program_Intervensi,Target_Sasaran,DO_Rate_Penerima,DO_Rate_Bukan_Penerima,Gap_Efek,Evaluasi_Kritis
+Beasiswa Finansial (Kelompok Ekonomi Rendah),Mahasiswa Ekonomi Rendah (n=1.111),9.0% (n=687),9.2% (n=424),-0.2%,Hampir tidak ada perbedaan; Bantuan finansial murni tidak cukup mencegah dropout tanpa pendampingan non-finansial.
+Program Pendampingan Mahasiswa (First-Gen),Mahasiswa Generasi Pertama (n=1.924),8.5% (n=1023),7.5% (n=901),+1.0%,"Efek Seleksi/Reverse Causality: Mahasiswa yang paling rentan/bermasalah secara proaktif dimasukkan program, namun format intervensi belum mampu menekan laju DO."

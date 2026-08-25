@@ -1,0 +1,5 @@
+risk_score,total_mahasiswa,persentase_populasi,ipk_rata_rata,ipk_standar_deviasi,total_do,do_rate_pct,total_lulus,lulus_rate_pct
+0,2344,46.88,3.37,0.39,26,1.11,544,23.21
+1,1426,28.52,3.15,0.43,51,3.58,282,19.78
+2,853,17.06,2.99,0.47,78,9.14,135,15.83
+3,377,7.54,2.81,0.47,54,14.32,45,11.94
